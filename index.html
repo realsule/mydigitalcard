@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="$ule - Software Developer Portfolio Card" />
+  <meta name="author" content="$ule" />
+  <title>$ule | Software Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container">
+
+    <!-- INTRODUCTION CARD -->
+    <section class="card intro" aria-label="Introduction">
+      <img src="" alt="$ule profile image" />
+      <div>
+        <h1>$ule — Software Developer</h1>
+        <p>Front-end Dev. | Passionate about clean UI, responsive design & creative problem-solving. Building Urban Crew’s digital experience.</p>
+      </div>
+    </section>
+
+    <!-- SKILLS CARD -->
+    <section class="card" aria-label="Skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Responsive Design</span>
+        <span class="skill-badge">Git & GitHub</span>
+        <span class="skill-badge">UI/UX Basics</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS CARD -->
+    <section class="card" aria-label="Projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <div class="project-info">
+            <h3>Urban Crew Website</h3>
+            <p>Landing page + e-commerce integration for streetwear brand.</p>
+          </div>
+          <a href="#" class="project-link" target="_blank">View</a>
+        </div>
+        <div class="project-card">
+          <div class="project-info">
+            <h3>JS Playground</h3>
+            <p>Vanilla JS mini-apps for fast prototyping and learning.</p>
+          </div>
+          <a href="#" class="project-link" target="_blank">View</a>
+        </div>
+        <div class="project-card">
+          <div class="project-info">
+            <h3>Portfolio Design</h3>
+            <p>Responsive, minimalistic portfolio built with HTML, CSS, and JS.</p>
+          </div>
+          <a href="#" class="project-link" target="_blank">View</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT CARD -->
+    <section class="card" aria-label="Contact Info">
+      <h2>Contact</h2>
+      <div class="contact-info">
+        <p>Email: <a href="mailto:real1sule@gmail.com">real1sule@gmail.com</a></p>
+        <p>WhatsApp: <a href="https://wa.me/254791714780" target="_blank">+254 791 714 780</a></p>
+        <p>GitHub: <a href="https://github.com/realsule" target="_blank">github.com/realsule</a></p>
+      </div>
+    </section>
+
+  </div>
+
+  <script>
+    // Smooth hover effect on cards
+    document.querySelectorAll('.card').forEach(card => {
+      card.addEventListener('mouseenter', () => card.style.transform = 'translateY(-5px)');
+      card.addEventListener('mouseleave', () => card.style.transform = 'translateY(0)');
+    });
+  </script>
+</body>
+</html>
